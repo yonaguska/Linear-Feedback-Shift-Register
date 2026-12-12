@@ -7,6 +7,7 @@ The linear feedback shift register (LFSR) is a two-board system, comprising a LE
 <img width="1206" height="953" alt="image" src="https://github.com/user-attachments/assets/f92c44b4-0d16-4bf4-b0cb-54addd3f1ef3" />
 The 16-bit LED Board
 
+
 <img width="1209" height="980" alt="image" src="https://github.com/user-attachments/assets/8ff0125b-50d7-4858-85a1-872601f3ad01" />
 The 16-bit LFSR circuitry
 
